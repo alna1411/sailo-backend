@@ -1,0 +1,366 @@
+{
+  "overview": {
+    "totalUsers": 0,
+    "destinations": 0,
+    "bookings": 0,
+    "revenue": 0
+  },
+  "users": [
+    {
+      "name": "anay",
+      "email": "anayk38@gmail.com",
+      "password": "anay",
+      "id": 1
+    },
+    {
+      "name": "anu",
+      "email": "anu123@gmail.com",
+      "password": "anu123",
+      "id": 2
+    }
+  ],
+  "destinations": [
+    {
+      "id": 1,
+      "path": "taiwan",
+      "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80",
+      "title": "Taiwan",
+      "heroImage": "https://intriper.com/wp-content/uploads/2023/03/Taiwan-pagara-a-los-turistas-para-que-visiten-su-pais-buscando-incrementar-los-indices-de-turismo-en-la-isla-para-2025.jpg",
+      "description": "Taiwan is an island of contrasts — neon-lit Taipei streets and night markets sit alongside jade-green mountains and coastal cliffs. Highlights include Taipei 101, Taroko Gorge, Sun Moon Lake, and incredible street food (xiaolongbao, beef noodle soup). It's compact, easy to explore, and packed with friendly local culture.",
+      "info": {
+        "country": "Taiwan",
+        "visa": "Visa-free for many nationalities (up to 90 days)",
+        "language": "Mandarin Chinese",
+        "currency": "New Taiwan Dollar (TWD)",
+        "area": "36,193 km²"
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1557409518-691ebcd96038?auto=format&fit=crop&w=1200&q=80",
+        "https://www.kkday.com/en-ph/blog/wp-content/uploads/tw_shutterstock_472924432.jpg",
+        "https://www.taiwantrip.com.tw/public/upload/phpfvE2Zc_b.jpg",
+        "https://eng.taiwan.net.tw/att/1/big_scenic_spots/pic_11653_2.jpg"
+      ],
+      "municipalities": [
+        {
+          "name": "Taipei",
+          "img": "https://www.pelago.com/img/destinations/taipei/0227-0524_taipei-xlarge.jpg"
+        },
+        {
+          "name": "Taichung",
+          "img": "https://media.cnn.com/api/v1/images/stellar/prod/160411171025-taichung-feng-chia-night-market.jpg?q=w_4000,h_3000,x_0,y_0,c_fill"
+        },
+        {
+          "name": "Kaohsiung",
+          "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/07/87/e2/d9.jpg"
+        },
+        {
+          "name": "Tainan",
+          "img": "https://www.taiwanobsessed.com/wp-content/uploads/2023/08/tainan-taiwan.jpg"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "path": "greece",
+      "title": "Greece",
+      "image": "https://res.cloudinary.com/enchanting/q_70,f_auto,w_1024,h_684,c_fit/enchanting-web/2023/09/Naxos-Greek-Islands.-Sunny-summer-landscape-with-rocky-island-Cyclades-in-Greece-1.jpg",
+      "heroImage": "https://www.zicasso.com/static/f0a152d1bc93dc1a7b2fd97679e949b2/508cd/f0a152d1bc93dc1a7b2fd97679e949b2.jpg",
+      "description": "Greece blends ancient history with bright Aegean islands and sparkling sea views. Visit Athens for the Acropolis, Santorini for iconic sunsets and whitewashed villages, and Crete for food and rugged landscapes. Mediterranean cuisine and slow island life are highlights.",
+      "info": {
+        "country": "Greece",
+        "visa": "Schengen rules apply for non-EU visitors",
+        "language": "Greek",
+        "currency": "Euro (€)",
+        "area": "131,957 km²"
+      },
+      "gallery": [
+        "https://wanderon-images.gumlet.io/gallery/new/2025/07/16/1752648567677-places-to-visit-in-greece.jpeg",
+        "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80",
+        "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/d4/0e/ea/caption.jpg?w=1200&h=-1&s=1&cx=1920&cy=1080&chk=v1_686368a229479726f3e9",
+        "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "municipalities": [
+        {
+          "name": "Athens",
+          "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa7FQAhK-CmH8bl91NITZ31DAgkdqBWjCvvA&s"
+        },
+        {
+          "name": "Santorini",
+          "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrTRLFwTZCgsBNh0sLGc_QOPTywWmvU7j8jA&s"
+        },
+        {
+          "name": "Mykonos",
+          "img": "https://content.r9cdn.net/rimg/dimg/63/30/85cee65b-city-46053-1673284fa31.jpg?width=1366&height=768&xhint=1272&yhint=1072&crop=true"
+        },
+        {
+          "name": "Crete",
+          "img": "https://media.istockphoto.com/id/545660058/photo/motorboat-at-clear-water-of-loutro-town-on-crete-island.jpg?s=612x612&w=0&k=20&c=tR89klvQp1nSH6DDwI5jFME3Qmtcem2sxqFp-ilDVm8="
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "path": "netherlands",
+      "title": "Netherlands",
+      "image": "https://hblimg.mmtcdn.com/content/hubble/img/countryimgs/mmt/destination/m_Netherlands_country_images_1_l_617_956.jpg",
+      "heroImage": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1600&q=80",
+      "description": "The Netherlands is known for canals, bike culture, tulip fields and charming cities. Amsterdam’s canals and museums, the colorful Keukenhof (tulip gardens), and windmills in the countryside are classic attractions — easy to experience via short train rides between cities.",
+      "info": {
+        "country": "Netherlands",
+        "visa": "Schengen rules apply for non-EU visitors",
+        "language": "Dutch",
+        "currency": "Euro (€)",
+        "area": "41,543 km²"
+      },
+      "gallery": [
+        "https://a.travel-assets.com/findyours-php/viewfinder/images/res70/504000/504084-amsterdam.jpg",
+        "https://hblimg.mmtcdn.com/content/hubble/img/countryimgs/mmt/destination/m_Netherlands_country_images_1_l_617_956.jpg",
+        "https://www.netherlands-tourism.com/wp-content/uploads/2013/11/Amsterdam.jpg",
+        "https://i.natgeofe.com/k/4a509698-ab53-4581-af61-4c4808a81a76/netherlands-tulip-fields.jpg?wp=1&w=1084.125&h=609"
+      ],
+      "municipalities": [
+        {
+          "name": "Amsterdam",
+          "img": "https://static01.nyt.com/images/2023/09/24/multimedia/24-36Hrs-Amsterdam-01-01-cwqt/24-36Hrs-Amsterdam-01-01-cwqt-videoSixteenByNineJumbo1600.jpg"
+        },
+        {
+          "name": "Rotterdam",
+          "img": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/24/86/f1/0c/miniworld-rotterdam.jpg?w=900&h=500&s=1"
+        },
+        {
+          "name": "Utrecht",
+          "img": "https://lp-cms-production.imgix.net/2025-09/Shutterstock2065956632.jpg?auto=format,compress&q=72&w=1440&h=810&fit=crop"
+        },
+        {
+          "name": "The Hague",
+          "img": "https://utrechtbyinge.nl/wp-content/uploads/2024/10/Daens-Greenhouse-coffee-lunch-hotel-where-to-stay-in-Utrecht-city-center-tips-BB--scaled.jpeg"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "path": "spain",
+      "title": "Spain",
+      "image": "https://images.unsplash.com/photo-1561632669-7f55f7975606?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3BhaW58ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000",
+      "heroImage": "https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1600&q=80",
+      "description": "Spain dazzles with diverse regions — Catalonia’s architecture, Andalusia’s flamenco and palaces, Madrid’s museums and culinary scene, and sun-drenched Mediterranean beaches. Tapas, lively plazas, and festivals are part of the Spanish experience.",
+      "info": {
+        "country": "Spain",
+        "visa": "Schengen rules apply for non-EU visitors",
+        "language": "Spanish",
+        "currency": "Euro (€)",
+        "area": "505,990 km²"
+      },
+      "gallery": [
+        "https://assets.vogue.com/photos/6603d64d13a27b5703522946/16:9/w_4496,h_2529,c_limit/509288876",
+        "https://a.travel-assets.com/findyours-php/viewfinder/images/res70/52000/52309-Seville.jpg",
+        "https://www.tripsavvy.com/thmb/DV4YcOy0xT9kcDamIS1jOBOWsMg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-900638830-42f0d6d3d7074f11af480cec720a909c.jpeg",
+        "https://www.telegraph.co.uk/content/dam/Travel/Destinations/Europe/Spain/Costa%20Brava/Costa%20Brava%20lead%20image.jpg?imwidth=640"
+      ],
+      "municipalities": [
+        {
+          "name": "Madrid",
+          "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0z6cPZ1AwV6Pz_DvyXMERx9A0YSgfCpSKrg&s"
+        },
+        {
+          "name": "Barcelona",
+          "img": "https://www.barcelo.com/guia-turismo/wp-content/uploads/que-visitar-en-barcelona-1.jpg"
+        },
+        {
+          "name": "Seville",
+          "img": "https://www.travelersuniverse.com/wp-content/uploads/2025/04/seville_s_fascinating_historical_highlights.jpg"
+        },
+        {
+          "name": "Granada",
+          "img": "https://www.gokitetours.com/wp-content/uploads/2025/01/The-10-Best-Things-to-Do-in-Granada-Spain-.webp"
+        }
+      ]
+    },
+    {
+      "title": "Tokyo",
+      "path": "japan",
+      "image": "https://explore-live.s3.eu-west-1.amazonaws.com/medialibraries/explore/explore-media/destinations/asia/japan/japan-thumb.jpg?ext=.jpg",
+      "heroImage": "https://www.kuonitumlare.com/documents/621599/1210980/Japan_banner.jpg",
+      "description": "Tokyo, Japan’s busy capital, mixes the ultramodern and the traditional, from neon-lit skyscrapers to historic temples. The opulent Meiji Shinto Shrine is known for its towering gate and surrounding woods. The Imperial Palace sits amid large public gardens. The city's many museums offer exhibits ranging from classical art (in the Tokyo National Museum) to a reconstructed kabuki theater (in the Edo-Tokyo Museum).",
+      "country": "Japan",
+      "visa": "Some nationalities are eligible for visa-free entry for a certain period.",
+      "currency": "Japanese Yen (JPY)",
+      "language": "Japanese",
+      "area": "131,957 km²",
+      "gallery": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTVyfv5W8_Ur7bu1ZjWPpq8xCpj8c0rXj95g&s",
+        "https://media.istockphoto.com/id/517154541/photo/tokyo-japan.jpg?s=612x612&w=0&k=20&c=TPZhDXPOG8OXsQUUD5OhkfyKk0sJWhpUU98Ur9z2r_8=",
+        "https://i.natgeofe.com/n/c76befd6-4bcb-4261-a915-652060b7d612/Cherry%20blossoms.jpg",
+        "https://www.ytravelblog.com/wp-content/uploads/2022/09/Senso-Ji-Temple-tokyo-600x400.jpg"
+      ],
+      "municipalities": [
+        {
+          "name": "Adachi",
+          "img": "https://www.gm-group2.net/img/lifestyle-tourism/municipalities-in-the-tokyo-metropolitan-area-01.jpg"
+        },
+        {
+          "name": "Arakawa-ku",
+          "img": "https://www.japan-guide.com/thumb/interest_history_1.jpg"
+        },
+        {
+          "name": "Bunkyo-ku",
+          "img": "https://cdn.shopify.com/s/files/1/0068/0394/7579/files/1108623_s_e64ff415-d096-4ffa-be65-60feaf105e6d_600x600.jpg?v=1677145268"
+        },
+        {
+          "name": "Chiyoda-ku",
+          "img": "https://i.pinimg.com/736x/6f/e1/44/6fe1443ca3ad366f84a0cbcbe7d7d224.jpg"
+        }
+      ],
+      "info": {
+        "country": "Japan",
+        "visa": "Some nationalities are eligible for visa-free entry for a certain period.",
+        "language": "Japanese",
+        "currency": "Japanese Yen (JPY)",
+        "area": "131,957 km²"
+      },
+      "id": 5
+    }
+  ],
+  "bookings": [
+    {
+      "id": 101,
+      "customer": "John Doe",
+      "email": "john@example.com",
+      "destination": "Greece",
+      "date": "2025-10-20",
+      "tickets": 2,
+      "phone": "9876543210",
+      "status": "Confirmed"
+    },
+    {
+      "id": 102,
+      "customer": "Emily Carter",
+      "email": "emily@gmail.com",
+      "destination": "Spain",
+      "date": "2025-11-02",
+      "tickets": 3,
+      "phone": "9998887776",
+      "status": "Pending"
+    },
+    {
+      "id": 103,
+      "customer": "Michael Lee",
+      "email": "michael@gmail.com",
+      "destination": "Taiwan",
+      "date": "2025-11-15",
+      "tickets": 1,
+      "phone": "9123456780",
+      "status": "Cancelled"
+    },
+    {
+      "customer": "Sujisha ",
+      "email": "sujishats8454@gmail.com",
+      "phone": "7025537584",
+      "date": "06-11-25",
+      "tickets": "5",
+      "message": "dvfdbfdb",
+      "destination": "Barcelona",
+      "status": "Pending",
+      "id": 104
+    },
+    {
+      "customer": "Abhijith",
+      "email": "abhijithkb12354@gmail.com",
+      "phone": "9778006160",
+      "date": "21-11-25",
+      "tickets": "5",
+      "message": "dvfdbfdb",
+      "destination": "Barcelona",
+      "status": "Pending",
+      "id": 105
+    },
+    {
+      "customer": "Alna",
+      "email": "alnaaji142004@gmail.com",
+      "phone": "7025537584",
+      "date": "21-11-25",
+      "tickets": "10",
+      "message": "dcvsdv",
+      "destination": "Temple Tour",
+      "status": "Pending",
+      "id": 106
+    },
+    {
+      "customer": "Meenu",
+      "email": "athulyath04@gmail.com",
+      "phone": "6282079950",
+      "date": "29-11-25",
+      "tickets": "4",
+      "message": "rgtrvbgtrb",
+      "destination": "Madrid",
+      "status": "Pending",
+      "id": 107
+    },
+    {
+      "customer": "Meenu",
+      "email": "athulyath04@gmail.com",
+      "phone": "6282079950",
+      "date": "29-11-25",
+      "tickets": "4",
+      "message": "rgtrvbgtrb",
+      "destination": "Madrid",
+      "status": "Pending",
+      "id": 108
+    },
+    {
+      "customer": "Meenu",
+      "email": "athulyath04@gmail.com",
+      "phone": "6282079950",
+      "date": "29-11-25",
+      "tickets": "4",
+      "message": "rgtrvbgtrb",
+      "destination": "Madrid",
+      "status": "Pending",
+      "id": 109
+    },
+    {
+      "customer": "Sarath",
+      "email": "alnaaji142004@gmail.com",
+      "phone": "7025537584",
+      "date": "22-11-25",
+      "tickets": "4",
+      "message": "rgtrvbgtrb",
+      "destination": "Madrid",
+      "status": "Pending",
+      "id": 110
+    },
+    {
+      "customer": "Sarath",
+      "email": "alnaaji142004@gmail.com",
+      "phone": "7025537584",
+      "date": "22-11-25",
+      "tickets": "4",
+      "message": "rgtrvbgtrb",
+      "destination": "Madrid",
+      "status": "Pending",
+      "id": 111
+    },
+    {
+      "customer": "Sarath",
+      "email": "alnaaji142004@gmail.com",
+      "phone": "7025537584",
+      "date": "22-11-25",
+      "tickets": "4",
+      "message": "rgtrvbgtrb",
+      "destination": "Madrid",
+      "status": "Pending",
+      "id": 112
+    },
+    {
+      "customer": "Sarath",
+      "email": "alnaaji142004@gmail.com",
+      "phone": "7025537584",
+      "date": "22-11-25",
+      "tickets": "4",
+      "message": "rgtrvbgtrb",
+      "destination": "Madrid",
+      "status": "Pending",
+      "id": 113
+    }
+  ]
+}
